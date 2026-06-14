@@ -104,6 +104,21 @@ export function HowItWorksSection() {
               aria-hidden="true"
               className="absolute bottom-0 left-0 w-full h-full object-contain object-bottom"
             />
+            {/* Blue color tint — recolors the pink tree to #0F3D4A */}
+            <div
+              className="absolute inset-0"
+              style={{ backgroundColor: "#0F3D4A", mixBlendMode: "color" }}
+              aria-hidden="true"
+            />
+            {/* Lime tint over the moss/ground at the bottom */}
+            <div
+              className="absolute inset-0"
+              style={{
+                background: "linear-gradient(to top, #B8FF00 0%, transparent 14%)",
+                mixBlendMode: "color",
+              }}
+              aria-hidden="true"
+            />
             {/* Fade sur le bord gauche */}
             <div className="absolute inset-0 bg-gradient-to-r from-[oklch(0.09_0.01_260)] via-transparent to-transparent pointer-events-none" />
           </div>

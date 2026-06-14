@@ -107,6 +107,16 @@ export function FooterSection() {
           style={{ backgroundColor: "#0F3D4A", mixBlendMode: "color" }}
           aria-hidden="true"
         />
+        {/* Lime tint over the grass/ground (the hillside foreground) */}
+        <div
+          className="absolute inset-0"
+          style={{
+            background:
+              "linear-gradient(to top, #B8FF00 0%, rgba(184,255,0,0.6) 45%, transparent 78%)",
+            mixBlendMode: "color",
+          }}
+          aria-hidden="true"
+        />
         {/* Gradient fade to black at bottom */}
         <div className="absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-black" />
         {/* Subtle dark vignette on sides */}

@@ -139,6 +139,15 @@ export function HeroSection() {
           style={{ backgroundColor: "#0F3D4A", mixBlendMode: "color" }}
           aria-hidden="true"
         />
+        {/* Lime tint over the ground/grass at the bottom */}
+        <div
+          className="absolute inset-0"
+          style={{
+            background: "linear-gradient(to top, #B8FF00 0%, #B8FF00 6%, transparent 16%)",
+            mixBlendMode: "color",
+          }}
+          aria-hidden="true"
+        />
         {/* Subtle overlay to ensure text readability on the left */}
         <div className="absolute inset-0 bg-gradient-to-r from-black/70 via-black/30 to-transparent" />
         <div className="absolute inset-0 bg-gradient-to-b from-black/20 via-transparent to-black/60" />

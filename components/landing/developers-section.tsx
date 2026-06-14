@@ -52,6 +52,21 @@ export function DevelopersSection() {
           aria-hidden="true"
           className="w-full h-full object-cover object-left-top"
         />
+        {/* Blue color tint — recolors the pink vegetation to #0F3D4A */}
+        <div
+          className="absolute inset-0"
+          style={{ backgroundColor: "#0F3D4A", mixBlendMode: "color" }}
+          aria-hidden="true"
+        />
+        {/* Lime tint over the mossy stairs (diagonal ground) */}
+        <div
+          className="absolute inset-0"
+          style={{
+            background: "linear-gradient(to top right, #B8FF00 0%, rgba(184,255,0,0.45) 35%, transparent 60%)",
+            mixBlendMode: "color",
+          }}
+          aria-hidden="true"
+        />
         {/* Fade left edge */}
         <div className="absolute inset-0 bg-gradient-to-r from-background via-background/60 to-transparent" />
         {/* Fade top edge */}
