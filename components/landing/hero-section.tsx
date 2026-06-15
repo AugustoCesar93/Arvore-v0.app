@@ -62,7 +62,7 @@ function BlurWord({ word, trigger }: { word: string; trigger: number }) {
   }, [trigger]);
 
   // gradient colours cycling across letter positions
-  const gradientColors = ["#eca8d6", "#a78bfa", "#67e8f9", "#fbbf24", "#eca8d6"];
+  const gradientColors = ["#0F3D4A", "#1d6e85", "#67e8f9", "#2a9bbd", "#0F3D4A"];
 
   return (
     <>
@@ -133,6 +133,21 @@ export function HeroSection() {
         >
           <source src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/bg-hero-0BnFGdr81Ifnj3WbBZoNt1KE4D5DMT.mp4" type="video/mp4" />
         </video>
+        {/* Blue color tint — recolors the pink tree to #0F3D4A while preserving lighting */}
+        <div
+          className="absolute inset-0"
+          style={{ backgroundColor: "#0F3D4A", mixBlendMode: "color" }}
+          aria-hidden="true"
+        />
+        {/* Lime tint over the ground/grass at the bottom */}
+        <div
+          className="absolute inset-0"
+          style={{
+            background: "linear-gradient(to top, #B8FF00 0%, #B8FF00 6%, transparent 16%)",
+            mixBlendMode: "color",
+          }}
+          aria-hidden="true"
+        />
         {/* Subtle overlay to ensure text readability on the left */}
         <div className="absolute inset-0 bg-gradient-to-r from-black/70 via-black/30 to-transparent" />
         <div className="absolute inset-0 bg-gradient-to-b from-black/20 via-transparent to-black/60" />

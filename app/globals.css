@@ -185,11 +185,11 @@
   .word-gradient {
     background: linear-gradient(
       45deg,
-      #eca8d6 0%,
-      #a78bfa 25%,
+      #0F3D4A 0%,
+      #1d6e85 25%,
       #67e8f9 50%,
-      #fbbf24 75%,
-      #eca8d6 100%
+      #2a9bbd 75%,
+      #0F3D4A 100%
     );
     background-size: 300% 300%;
     background-clip: text;

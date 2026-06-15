@@ -168,8 +168,12 @@ export function AsciiScene() {
           ASCII_CHARS[Math.max(0, Math.min(ASCII_CHARS.length - 1, charIndex))];
 
         const brightness = 0.2 + normalizedZ * 0.8;
-        const green = Math.floor(180 + normalizedZ * 75);
-        ctx.fillStyle = `rgba(${Math.floor(green * 0.6)}, ${green}, ${Math.floor(green * 0.7)}, ${brightness})`;
+        // Base color #0F3D4A -> rgb(15, 61, 74), brightened with depth
+        const tint = 0.6 + normalizedZ * 0.9;
+        const r = Math.floor(15 * tint);
+        const g = Math.floor(61 * tint);
+        const b = Math.floor(74 * tint);
+        ctx.fillStyle = `rgba(${r}, ${g}, ${b}, ${brightness})`;
         ctx.fillText(char, point.x, point.y);
       });
 
@@ -180,7 +184,7 @@ export function AsciiScene() {
         const py = (Math.cos(time * 0.3 + i * 0.7) * 0.3 + 0.5) * height;
         const pz = Math.sin(time + i) * 0.5 + 0.5;
 
-        ctx.fillStyle = `rgba(100, 200, 150, ${pz * 0.3})`;
+        ctx.fillStyle = `rgba(45, 155, 189, ${pz * 0.3})`;
         ctx.fillText(
           ASCII_CHARS[Math.floor(pz * (ASCII_CHARS.length - 1))],
           px,

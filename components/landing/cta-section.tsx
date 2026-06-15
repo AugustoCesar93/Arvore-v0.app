@@ -84,11 +84,26 @@ export function CtaSection() {
               </div>
 
               {/* Right image */}
-              <div className="hidden lg:flex items-end justify-center w-[600px] h-[650px] -mr-16">
+              <div className="hidden lg:flex items-end justify-center w-[600px] h-[650px] -mr-16 relative">
                 <img
                   src="/images/bridge.png"
                   alt="Two trees connected by glowing arcs"
                   className="w-full h-full object-contain object-bottom"
+                />
+                {/* Blue color tint — recolors the pink trees to #0F3D4A */}
+                <div
+                  className="absolute inset-0"
+                  style={{ backgroundColor: "#0F3D4A", mixBlendMode: "color" }}
+                  aria-hidden="true"
+                />
+                {/* Lime tint over the mossy cliff tops (ground) */}
+                <div
+                  className="absolute inset-0"
+                  style={{
+                    background: "linear-gradient(to top, #B8FF00 0%, rgba(184,255,0,0.5) 20%, transparent 38%)",
+                    mixBlendMode: "color",
+                  }}
+                  aria-hidden="true"
                 />
               </div>
             </div>

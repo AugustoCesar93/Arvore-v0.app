@@ -216,6 +216,21 @@ export function FeaturesSection() {
                 className="absolute inset-0 w-full h-full object-cover object-center"
                 style={{ transform: "scaleX(-1)" }}
               />
+              {/* Blue color tint — recolors the pink vegetation to #0F3D4A */}
+              <div
+                className="absolute inset-0"
+                style={{ backgroundColor: "#0F3D4A", mixBlendMode: "color" }}
+                aria-hidden="true"
+              />
+              {/* Lime tint over the grassy ledge at the top */}
+              <div
+                className="absolute inset-0"
+                style={{
+                  background: "linear-gradient(to bottom, #B8FF00 0%, rgba(184,255,0,0.5) 22%, transparent 42%)",
+                  mixBlendMode: "color",
+                }}
+                aria-hidden="true"
+              />
               {/* Fade left edge into black */}
               <div className="absolute inset-0 bg-gradient-to-r from-black via-transparent to-transparent" />
             </div>
